@@ -1,4 +1,4 @@
-FROM debian:13.7-slim
+FROM debian:13.8-slim
 
 ADD entrypoint.sh /entrypoint.sh
 RUN chmod a+x /entrypoint.sh
